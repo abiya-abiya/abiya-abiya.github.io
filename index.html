@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Abdulloh Nuraliyev — Python Backend</title>
-<meta name="description" content="Abdulloh Nuraliyev, Junior Python Backend Developer, Tashkent. Django, DRF, FastAPI, PostgreSQL, Docker.">
+<meta name="description" content="Abdulloh Nuraliyev, Junior Python Backend Developer, Tashkent. Django, DRF, PostgreSQL, Docker, AWS EC2.">
 <meta property="og:title" content="Abdulloh Nuraliyev — Python Backend">
-<meta property="og:description" content="Django, DRF, FastAPI, PostgreSQL, Docker. Tashkent, Uzbekistan.">
+<meta property="og:description" content="Django, DRF, PostgreSQL, Docker, AWS EC2. Tashkent, Uzbekistan.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://abiya-abiya.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M0 16h32' stroke='%23d3202b' stroke-width='8'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23fff' stroke='%2314171c' stroke-width='5'/%3E%3C/svg%3E">
@@ -39,7 +39,7 @@ if(l==='en')document.documentElement.lang='en'}
  <div>
   <h1>Abdulloh Nuraliyev</h1>
   <p class="role"><span lang="uz">Junior Python Backend dasturchi, Toshkent</span><span lang="en">Junior Python Backend Developer, Tashkent</span></p>
-  <p><span lang="uz">Django, DRF va FastAPI yordamida REST API va veb-backendlar yarataman, ularni Docker, Nginx va PostgreSQL bilan serverga joylayman. TATU bitiruvchi kurs talabasiman va hozir ish qidiryapman.</span><span lang="en">I build REST APIs and web backends with Django, DRF and FastAPI, and I deploy them with Docker, Nginx and PostgreSQL. I am a final-year student at TUIT, and I am looking for a job.</span></p>
+  <p><span lang="uz">Django va Django REST Framework yordamida REST API va veb-backendlar yarataman, ularni Docker, Nginx va AWS EC2 bilan serverga joylayman. TATU bitiruvchi kurs talabasiman.</span><span lang="en">I build REST APIs and web backends with Django and Django REST Framework, and I deploy them with Docker, Nginx and AWS EC2. I am a final-year student at TUIT.</span></p>
   <div class="go">
    <a class="btn" href="#contact"><span lang="uz">Bogʻlanish</span><span lang="en">Get in touch</span></a>
    <a class="btn" lang="uz" href="Nuraliyev_Abdulloh_Resume_uz.pdf">Rezyume (PDF)</a><a class="btn" lang="en" href="Nuraliyev_Abdulloh_Resume_en.pdf">Resume (PDF)</a>
@@ -83,11 +83,11 @@ if(l==='en')document.documentElement.lang='en'}
   <img class="shot" src="img/murosa.jpg" width="1200" height="750" alt="Murosa">
  </div>
  <ul>
-  <li><span lang="uz">Django REST Framework asosida REST API yaratdim: foydalanuvchilar, nizolar, mediatorlar, uchrashuv xonalari va statistika.</span><span lang="en">Built the REST API with Django REST Framework: accounts, dispute cases, mediators, meeting rooms and statistics.</span></li>
-  <li><span lang="uz">Nizolarni turlarga ajratish va kelishuv matnlarini tayyorlash uchun LLM’ni uladim (httpx, Pydantic); qonun hujjatlari boʻyicha BM25 qidiruvini qoʻshdim.</span><span lang="en">Integrated an LLM through httpx and Pydantic to classify disputes and draft settlement texts, with BM25 search over legal documents.</span></li>
-  <li><span lang="uz">Backendni Gunicorn, Nginx va systemd bilan AWS EC2 serveriga joyladim; Next.js frontend Netlify’da ishlaydi.</span><span lang="en">Deployed the backend to AWS EC2 with Gunicorn, Nginx and systemd; the Next.js frontend runs on Netlify.</span></li>
+  <li><span lang="uz">REST API’ning asosiy qismini Django REST Framework’da yozdim: foydalanuvchilar, nizolar, mediatorlar, toʻlovlar va statistika. Uchrashuv xonalari modulini jamoadoshim bilan birga qildik.</span><span lang="en">Wrote most of the REST API with Django REST Framework: accounts, dispute cases, mediators, payouts and statistics. Shared the meeting-room module with a teammate.</span></li>
+  <li><span lang="uz">Operator paneli API’sini yozdim: mediatorlarni tasdiqlash, nizolarni filtrlash va foydalanuvchilarni bloklash. Rol tekshiruvlari maxfiy nizo maʼlumotlarini adminlardan yashiradi. AI qismini jamoadoshim yozgan.</span><span lang="en">Built the operator panel API: approve mediators, filter cases and block users, with role checks that keep private case data hidden from admins. A teammate wrote the AI features.</span></li>
+  <li><span lang="uz">Backendni Gunicorn, Nginx va systemd bilan AWS EC2 serveriga joyladim va HTTPS’ni sozladim.</span><span lang="en">Deployed the backend to AWS EC2 with Gunicorn, Nginx, systemd and HTTPS.</span></li>
  </ul>
- <ol class="route"><li>Next.js</li><li>Nginx</li><li>Gunicorn</li><li>Django + DRF</li><li>LLM + BM25</li></ol>
+ <ol class="route"><li>Next.js</li><li>Nginx</li><li>Gunicorn</li><li>Django + DRF</li></ol>
 </div></section>
 
 <section class="band proj" id="ustudy" style="--c:var(--blue)"><div class="wrap">
@@ -168,15 +168,15 @@ if(l==='en')document.documentElement.lang='en'}
  </div>
  <div class="facts">
   <div><h3><span lang="uz">Koʻnikmalar</span><span lang="en">Skills</span></h3><dl>
-   <dt>Backend</dt><dd>Python, Django, Django REST Framework, FastAPI, REST API, aiogram</dd>
-   <dt><span lang="uz">Maʼlumotlar va infratuzilma</span><span lang="en">Data and infrastructure</span></dt><dd>PostgreSQL, Redis, Celery, Docker, Docker Compose, Nginx, Gunicorn</dd>
+   <dt>Backend</dt><dd>Python, Django, Django REST Framework, REST API, JWT, Swagger / OpenAPI, aiogram; <span lang="uz">FastAPI va WebSockets (asoslari)</span><span lang="en">FastAPI and WebSockets (basics)</span></dd>
+   <dt><span lang="uz">Maʼlumotlar va infratuzilma</span><span lang="en">Data and infrastructure</span></dt><dd>PostgreSQL, Redis, Celery, Docker, Docker Compose, Nginx, Gunicorn, AWS EC2</dd>
    <dt><span lang="uz">Vositalar</span><span lang="en">Tools</span></dt><dd>Git, GitHub, Linux</dd></dl></div>
   <div><h3><span lang="uz">Taʼlim</span><span lang="en">Education</span></h3><dl>
    <dt><span lang="uz">Toshkent axborot texnologiyalari universiteti (TATU)</span><span lang="en">Tashkent University of Information Technologies (TUIT)</span></dt><dd><span lang="uz">Bakalavr, Kompyuter dasturlash. 2023-yil avgust – 2027-yil may</span><span lang="en">Bachelor’s degree, Computer Programming. Aug 2023 – May 2027</span></dd>
    <dt><span lang="uz">Ustudy IT markazi, Toshkent</span><span lang="en">Ustudy IT Center, Tashkent</span></dt><dd><span lang="uz">Python Backend dasturlash kursi, 2026-yilda tugatganman</span><span lang="en">Python Backend Development course, completed 2026</span></dd></dl></div>
   <div><h3><span lang="uz">Tillar</span><span lang="en">Languages</span></h3><dl>
    <dt><span lang="uz">Oʻzbek tili</span><span lang="en">Uzbek</span></dt><dd><span lang="uz">Ona tili</span><span lang="en">Native</span></dd>
-   <dt><span lang="uz">Ingliz tili</span><span lang="en">English</span></dt><dd><span lang="uz">C1. Anime, manga va multfilmlarni frilans tarjima qilganman</span><span lang="en">C1. I have translated anime, manga and cartoons as a freelancer</span></dd>
+   <dt><span lang="uz">Ingliz tili</span><span lang="en">English</span></dt><dd><span lang="uz">C1 (IELTS Academic 7.0)</span><span lang="en">C1 (IELTS Academic 7.0)</span></dd>
    <dt><span lang="uz">Rus tili</span><span lang="en">Russian</span></dt><dd><span lang="uz">Boshlangʻich (A1)</span><span lang="en">Basic (A1)</span></dd></dl></div>
  </div>
 </div></section>
